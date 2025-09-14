@@ -1,0 +1,106 @@
+/* Root container */
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa; /* Light background */
+  min-height: 100vh;
+}
+
+/* Card wrapper */
+.card {
+  padding: 2rem;
+  border-radius: 12px;
+  border: none;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Header styling */
+h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+/* Input and button enhancements */
+input.form-control {
+  border-radius: 8px 0 0 8px;
+  border-right: none;
+  box-shadow: none;
+}
+
+.input-group .btn {
+  border-radius: 0 8px 8px 0;
+}
+
+/* List items */
+.list-group-item {
+  transition: background-color 0.3s ease;
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.list-group-item:hover {
+  background-color: #f1f1f1;
+}
+
+/* Todo text styles */
+.todo-text {
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+/* Edit mode input */
+input.edit-input {
+  border-radius: 6px;
+}
+
+/* Buttons */
+.btn-sm {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+/* Badge styling */
+.badge-success {
+  background-color: #198754 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .input-group .form-control {
+    font-size: 1rem;
+  }
+}
+
+/* Optional: Light spin animation for fun */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Unused logo styles removed */
